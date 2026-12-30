@@ -2,7 +2,7 @@ For entertainment and educational purposes only. Not legal or tax advice. Inform
 
 # Team Riverside County (California)
 
-The Runtime Republic county team for **Riverside County, California**.
+The Runtime Republic county team for **Riverside County, California**. Private repo: only the team and its admins can see it.
 
 **Goal:** watch the Board of Supervisors, the city councils and the school boards between elections, and get the county's property tax report to **Level 2, Verified**, by March 31, 2027.
 
